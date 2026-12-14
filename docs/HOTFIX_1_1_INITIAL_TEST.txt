@@ -1,0 +1,33 @@
+TAP version 13
+# Subtest: round-trip: authenticated client GET /api/state then unchanged POST /api/state returns 200
+not ok 1 - round-trip: authenticated client GET /api/state then unchanged POST /api/state returns 200
+  ---
+  duration_ms: 972.929208
+  type: 'test'
+  location: '/Users/baybo/Downloads/Diplom_application/auction_app/server/hotfix11.integration.test.cjs:96:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    unchanged state save failed with 403: {"error":"PROTECTED_WALLET_FIELD"}
+    
+    403 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 403
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/Users/baybo/Downloads/Diplom_application/auction_app/server/hotfix11.integration.test.cjs:100:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1145.430625

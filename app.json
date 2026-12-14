@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Auction.mn",
+    "slug": "auction-mn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": ["auction", "auctionmn"],
+    "userInterfaceStyle": "light",
+    "icon": "./assets/brand-logo.png",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/brand-logo.png",
+      "name": "Auction.mn",
+      "shortName": "Auction.mn",
+      "description": "Монголын дуудлага худалдааны платформ",
+      "themeColor": "#060A12",
+      "backgroundColor": "#060A12",
+      "display": "standalone",
+      "orientation": "portrait"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "mn.auction.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "versionCode": 1,
+      "softwareKeyboardLayoutMode": "pan",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand-logo.png",
+        "backgroundColor": "#060A12"
+      },
+      "package": "mn.auction.app"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Зар болон профайлдаа зураг нэмэхийн тулд зураг сонгох зөвшөөрөл шаардлагатай.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/brand-logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#060A12"
+        }
+      ]
+    ]
+  }
+}
